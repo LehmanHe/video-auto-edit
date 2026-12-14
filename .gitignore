@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+output/
+out/
+*.mp4
+*.mkv
+*.wav
+*.ass
+*.srt
+!examples/**/*.ass
+.DS_Store
+Thumbs.db
